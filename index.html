@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="index.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Portfolio website</title>
+</head>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<body style="background-color: grey;">
+    <script>
+        AOS.init();
+    </script>
+
+    <!-- ====================================NAVBAR======================== -->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <img src="images/logo2 (2).png" alt="Error" style="height: 85px;margin-left: 50px;">
+            <div class="collapse navbar-collapse fs-5" id="navbarNav">
+                <ul class="navbar-nav" id="navbar">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="">Portfolio</a>
+                    </li>
+                    <li>
+                        <a class="nav-link active" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="signup.html">Signup</a>
+                    </li>
+                    <li class="nav-item">
+                        <button id="btnss"><a class="nav-link active" href="contact.html">Contact Us</a></button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- =============Slider=========== -->
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/slide1.png" class="d-block w-100 mt-0" alt="Error" data-aos="fade-left">
+            </div>
+        </div>
+    </div>
+    <div class="container" style="height: 100px;margin-left: 40px;" data-aos="fade-right">
+        <p style="background-color: skyblue;width: 600px;text-align: center;" class="mt-5">ELEVATE YOUR BRAND:
+            PROFESSIONALLY
+            CRAFTED WEBSITE FOR YOUR BUSINESS</p>
+        <h2 style="width: 500px;">ʟᴇᴛ’s ʙᴜɪʟᴅ ᴀɴ ᴇxᴄᴇᴘᴛɪᴏɴᴀʟ ᴡᴇʙsɪᴛᴇ ᴛᴏɢᴇᴛʜᴇʀ.</h2>
+        <p style="width: 500px;font-size: medium;" class="">𝑾𝒆 𝒂𝒓𝒆 𝒕𝒉𝒆 𝑴𝒂𝒌𝒆 𝑳𝒐𝒕𝒔 𝑭𝒐𝒖𝒏𝒅𝒂𝒕𝒊𝒐𝒏.
+            𝑾𝒆 𝒅𝒆𝒔𝒊𝒈𝒏 𝒑𝒓𝒐𝒇𝒆𝒔𝒔𝒊𝒐𝒏𝒂𝒍 𝒘𝒆𝒃𝒔𝒊𝒕𝒆𝒔 𝒇𝒐𝒓 𝒕𝒉𝒐𝒔𝒆 𝒊𝒏 𝒏𝒆𝒆𝒅. 𝑾𝒆’𝒓𝒆
+            𝒐𝒇𝒇𝒆𝒓𝒊𝒏𝒈 𝒐𝒖𝒓 𝒅𝒆𝒔𝒊𝒈𝒏 𝒔𝒆𝒓𝒗𝒊𝒄𝒆𝒔 𝒂𝒕 𝒂𝒏 𝒂𝒇𝒇𝒐𝒓𝒅𝒂𝒃𝒍𝒆 𝒓𝒂𝒕𝒆 𝒕𝒐
+            𝒔𝒖𝒑𝒑𝒐𝒓𝒕 𝒔𝒎𝒂𝒍𝒍 𝒃𝒖𝒔𝒊𝒏𝒆𝒔𝒔𝒆𝒔 𝒊𝒏 𝒃𝒖𝒊𝒍𝒅𝒊𝒏𝒈 𝒕𝒉𝒆𝒊𝒓 𝒐𝒏𝒍𝒊𝒏𝒆
+            𝒑𝒓𝒆𝒔𝒆𝒏𝒄𝒆.
+        </p>
+    </div>
+    <!-- =================Cards================= -->
+    <div class="container">
+        <div class=" row about align-items-center p-2 mt-5">
+            <div class="col-sm-12 col-md-6 col-lg-6 d-flex align-items-center p-5">
+                <div style="box-shadow: 0px 0.5rem 1rem -0.5rem black;border: 0px;border-width: 15--;">
+                    <div class="para p-4" style="box-shadow: 0px 0.5rem 1rem -0.5rem black;">
+                        <h4 class="display-6 text-center"
+                            style="background-color:#132f3d;;border-radius: 5px;height: 125x;color: white;">
+                            ᴘʟᴇᴀsᴇ sᴇʟᴇᴄᴛ ʏᴏᴜʀ ᴘᴀᴄᴋᴀɢᴇ
+                            <p class="lh-3 fs-6">𝐎𝐧𝐜𝐞 𝐲𝐨𝐮𝐫 𝐨𝐫𝐝𝐞𝐫 𝐢𝐬 𝐩𝐥𝐚𝐜𝐞𝐝, 𝐰𝐞'𝐥𝐥 𝐫𝐞𝐚𝐜𝐡
+                                𝐨𝐮𝐭 𝐭𝐨 𝐲𝐨𝐮 𝐬𝐡𝐨𝐫𝐭𝐥𝐲.</p>
+                        </h4>
+                        <div>
+                            <div style="display: flex;box-shadow: 0px 0.5rem 1rem -0.5rem black;border: 0px;">
+                                <div class="card " style="width: 13rem;margin-right: 2px;">
+                                    <div class="card-body">
+                                        <p class="head card-text fs-5">𝑩𝒖𝒔𝒊𝒏𝒆𝒔𝒔 𝑷𝒓𝒐 𝑾𝒆𝒃𝒔𝒊𝒕𝒆</p>
+                                        <div class="price fs-5"><b> $99 99</b></div>
+                                        <hr>
+                                        <p>𝟓-𝐏𝐚𝐠𝐞 𝐖𝐞𝐛𝐬𝐢𝐭𝐞</p>
+                                        <hr>
+                                        <p>𝐃𝐨𝐦𝐚𝐢𝐧 𝐑𝐞𝐠𝐢𝐬𝐭𝐫𝐚𝐭𝐢𝐨𝐧</p>
+                                        <hr>
+                                        <p>𝐖𝐞𝐛 𝐇𝐨𝐬𝐭𝐢𝐧𝐠*</p>
+                                        <hr>
+                                        <p>𝐁𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐄𝐦𝐚𝐢𝐥</p>
+                                        <hr>
+                                        <p>𝐒𝐄𝐎 𝐎𝐩𝐭𝐢𝐦𝐢𝐳𝐞𝐝 𝐃𝐞𝐬𝐢𝐠𝐧</p>
+                                        <hr>
+                                        <button id="btnss" class="fs-5">𝚂𝚝𝚊𝚛𝚝 𝙽𝚘𝚠</button>
+                                    </div>
+                                </div>
+                                <div class="card" style="width: 13rem;margin-left: 2px;">
+                                    <div class="card-body">
+                                        <p class="heads card-text fs-5">𝑬-𝑪𝒐𝒎𝒎𝒆𝒓𝒄𝒆 𝑾𝒆𝒃𝒔𝒊𝒕𝒆</p>
+                                        <div class="price fs-5"><b>$199 99</b></div>
+                                        <hr>
+                                        <p>𝟏𝟎 𝐏𝐫𝐨𝐝𝐮𝐜𝐭𝐬 𝐋𝐢𝐬𝐭𝐞𝐝</p>
+                                        <hr>
+                                        <p>𝐃𝐨𝐦𝐚𝐢𝐧 𝐑𝐞𝐠𝐢𝐬𝐭𝐫𝐚𝐭𝐢𝐨𝐧</p>
+                                        <hr>
+                                        <p>𝐖𝐞𝐛 𝐇𝐨𝐬𝐭𝐢𝐧𝐠*</p>
+                                        <hr>
+                                        <p>𝐁𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐄𝐦𝐚𝐢𝐥</p>
+                                        <hr>
+                                        <p>𝐒𝐄𝐎 𝐎𝐩𝐭𝐢𝐦𝐢𝐳𝐞𝐝 𝐃𝐞𝐬𝐢𝐠𝐧</p>
+                                        <hr>
+                                        <button id="btnss" class="fs-5">𝚂𝚝𝚊𝚛𝚝 𝙽𝚘𝚠</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-12 col-md-6 col-lg-6 d-flex btn btn-lg fw-bold fs-5 w-50 d-block mx-auto align-items-center"
+                data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500">
+                <img src="images/self.jpg" class="img-thumbnail h-25" alt="Error">
+            </div>
+            <p class="mt-0">*𝑴𝒐𝒏𝒕𝒉𝒍𝒚 𝒎𝒂𝒊𝒏𝒕𝒆𝒏𝒂𝒏𝒄𝒆 𝒇𝒆𝒆 𝒓𝒆𝒒𝒖𝒊𝒓𝒆𝒅 𝒕𝒐 𝒉𝒐𝒔𝒕 𝒚𝒐𝒖𝒓
+                𝒘𝒆𝒃𝒔𝒊𝒕𝒆 𝒂𝒏𝒅 𝒌𝒆𝒆𝒑 𝒊𝒕 𝒖𝒑 𝒕𝒐 𝒅𝒂𝒕𝒆.</p>
+        </div>
+    </div>
+    <!-- ==================section================ -->
+    <div class="row">
+        <div class="col-sm-6 mb-3 mb-sm-0" style="margin-left: 100px;">
+            <div class="card" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                <div class="card-body" style="box-shadow: 0px 0.5rem 1rem -0.5rem black;border: 0px;">
+                    <img src="images/image.png" alt="Error" style="float: left; margin-top: 30px;margin-right: 20px;">
+                    <p class="container mt-3" style="margin-right: 10px;font-size: large;">𝐁𝐞𝐜𝐚𝐮𝐬𝐞 𝐨𝐟 𝐲𝐨𝐮𝐫
+                        𝐬𝐮𝐩𝐩𝐨𝐫𝐭, 𝐰𝐞 𝐚𝐫𝐞 𝐚𝐛𝐥𝐞 𝐭𝐨 𝐩𝐫𝐨𝐯𝐢𝐝𝐞 𝐨𝐮𝐫 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥 𝐰𝐞𝐛
+                        𝐝𝐞𝐬𝐢𝐠𝐧 𝐬𝐞𝐫𝐯𝐢𝐜𝐞𝐬 𝐚𝐭 𝐥𝐢𝐭𝐭𝐥𝐞 𝐭𝐨 𝐧𝐨 𝐜𝐨𝐬𝐭 𝐭𝐨 𝐭𝐡𝐨𝐬𝐞 𝐢𝐧
+                        𝐧𝐞𝐞𝐝. 𝐎𝐮𝐫 𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐢𝐬 𝐭𝐨 𝐥𝐞𝐚𝐯𝐞 𝐧𝐨 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐛𝐞𝐡𝐢𝐧𝐝.
+                        𝐋𝐞𝐭𝐬 𝐠𝐞𝐭 𝐬𝐭𝐚𝐫𝐭𝐞𝐝 𝐭𝐨𝐝𝐚𝐲!</p>
+                    <p style="font-size: large;">
+                        𝐈𝐟 𝐲𝐨𝐮 𝐰𝐨𝐮𝐥𝐝 𝐥𝐢𝐤𝐞 𝐭𝐨 𝐝𝐨𝐧𝐚𝐭𝐞 𝐭𝐨 𝐨𝐮𝐫 𝐜𝐚𝐮𝐬𝐞 𝐩𝐥𝐞𝐚𝐬𝐞 𝐯𝐢𝐬𝐢𝐭
+                        𝐇𝐄𝐑𝐄. 𝐓𝐡𝐚𝐧𝐤 𝐲𝐨𝐮 𝐟𝐨𝐫 𝐲𝐨𝐮𝐫 𝐠𝐞𝐧𝐞𝐫𝐨𝐬𝐢𝐭𝐲!
+                    </p>
+
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6 mt-5" style="width: 400px;margin-left: 100px;">
+            <div class="card" data-aos="fade-up" data-aos-duration="3000">
+                <div class="card-body" style="box-shadow: 0px 0.5rem 1rem -0.5rem black;border: 0px;">
+                    <p style="font-size: large; gap: 20px;">“𝐈 𝐜𝐚𝐧’𝐭 𝐭𝐞𝐥𝐥 𝐲𝐨𝐮 𝐡𝐨𝐰 𝐦𝐮𝐜𝐡 𝐈
+                        𝐚𝐩𝐩𝐫𝐢𝐜𝐢𝐚𝐭𝐞 𝐲𝐨𝐮𝐫 𝐜𝐨𝐦𝐩𝐥𝐢𝐦𝐞𝐧𝐭𝐚𝐫𝐲 𝐰𝐞𝐛𝐬𝐢𝐭𝐞 𝐬𝐞𝐫𝐯𝐢𝐜𝐞. 𝐌𝐲
+                        𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐢𝐬 𝐫𝐞𝐚𝐥𝐥𝐲 𝐭𝐚𝐤𝐢𝐧𝐠 𝐨𝐟𝐟 𝐚𝐧𝐝 𝐈 𝐚𝐦 𝐬𝐨 𝐭𝐡𝐚𝐧𝐤𝐟𝐮𝐥 𝐭𝐨
+                        𝐲𝐨𝐮!”</p>
+                    <center>
+                        <h5><i>Torri Attenborough</i></h5>
+                    </center>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================section2========================== -->
+
+    <div class="container">
+        <div class=" row about align-items-center p-2 mt-5">
+            <div class="col-sm-12 col-md-6 col-lg-6 d-flex align-items-center p-5">
+                <div>
+                    <div>
+                        <p class="display-6 text-center fs-3" style="width: 500px; text-align: left;color: #132f3d;">
+                            <b>𝙰𝙲𝙷𝙸𝙴𝚅𝙴 𝙸𝙽𝙲𝚁𝙴𝙳𝙸𝙱𝙻𝙴 𝚁𝙴𝚂𝚄𝙻𝚂 𝚃𝙷𝙰𝚃 𝙰𝚁𝙴 𝚄𝙽𝚁𝙸𝚅𝙰𝙻𝙴𝙳 𝙸𝙽
+                                𝚃𝙷𝙴 𝚆𝙴𝙱 𝙳𝙴𝚂𝙸𝙶𝙽 𝙸𝙽𝙳𝚄𝚂𝚃𝚁𝚈.
+                            </b>
+                        </p>
+                        <div>
+                            <div>
+                                <div style="width: 800px;margin-right: 80px;">
+                                    <div style="margin-right: 40px; width: 400px;font-size: large;">
+                                        <p>𝐎𝐮𝐫 𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐢𝐬 𝐭𝐨 𝐞𝐦𝐩𝐨𝐰𝐞𝐫 𝐟𝐥𝐞𝐝𝐠𝐥𝐢𝐧𝐠
+                                            𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐨𝐰𝐧𝐞𝐫𝐬 𝐛𝐲 𝐩𝐫𝐨𝐯𝐢𝐝𝐢𝐧𝐠 𝐭𝐡𝐞𝐦 𝐰𝐢𝐭𝐡
+                                            𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥, 𝐡𝐢𝐠𝐡-𝐪𝐮𝐚𝐥𝐢𝐭𝐲 𝐰𝐞𝐛𝐬𝐢𝐭𝐞𝐬 𝐚𝐭 𝐚𝐧
+                                            𝐚𝐟𝐟𝐨𝐫𝐝𝐚𝐛𝐥𝐞 𝐜𝐨𝐬𝐭. 𝐖𝐞 𝐬𝐭𝐫𝐢𝐯𝐞 𝐭𝐨 𝐥𝐞𝐯𝐞𝐥 𝐭𝐡𝐞
+                                            𝐩𝐥𝐚𝐲𝐢𝐧𝐠 𝐟𝐢𝐞𝐥𝐝 𝐚𝐧𝐝 𝐠𝐢𝐯𝐞 𝐬𝐦𝐚𝐥𝐥 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬
+                                            𝐨𝐰𝐧𝐞𝐫𝐬 𝐭𝐡𝐞 𝐭𝐨𝐨𝐥𝐬 𝐭𝐡𝐞𝐲 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐬𝐮𝐜𝐜𝐞𝐞𝐝 𝐢𝐧
+                                            𝐭𝐨𝐝𝐚𝐲’𝐬 𝐝𝐢𝐠𝐢𝐭𝐚𝐥 𝐚𝐠𝐞 𝐚𝐧𝐝 𝐮𝐧𝐥𝐞𝐚𝐬𝐡 𝐭𝐡𝐞𝐢𝐫
+                                            𝐟𝐮𝐥𝐥 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥.</p>
+                                        <p>𝐎𝐮𝐫 𝐜𝐥𝐢𝐞𝐧𝐭𝐬 𝐚𝐫𝐞 𝐚𝐭 𝐭𝐡𝐞 𝐡𝐞𝐚𝐫𝐭 𝐨𝐟 𝐞𝐯𝐞𝐫𝐲𝐭𝐡𝐢𝐧𝐠
+                                            𝐰𝐞 𝐝𝐨. 𝐖𝐞’𝐫𝐞 𝐝𝐞𝐝𝐢𝐜𝐚𝐭𝐞𝐝 𝐭𝐨 𝐩𝐫𝐨𝐯𝐢𝐝𝐢𝐧𝐠
+                                            𝐩𝐞𝐫𝐬𝐨𝐧𝐚𝐥𝐢𝐳𝐞𝐝, 𝐚𝐭𝐭𝐞𝐧𝐭𝐢𝐯𝐞 𝐬𝐞𝐫𝐯𝐢𝐜𝐞 𝐭𝐨 𝐞𝐚𝐜𝐡
+                                            𝐚𝐧𝐝 𝐞𝐯𝐞𝐫𝐲 𝐨𝐧𝐞 𝐨𝐟 𝐨𝐮𝐫 𝐜𝐥𝐢𝐞𝐧𝐭𝐬, 𝐚𝐧𝐝 𝐛𝐞𝐥𝐢𝐞𝐯𝐞
+                                        </p>
+                                        <p>𝐭𝐡𝐚𝐭 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐬𝐭𝐫𝐨𝐧𝐠 𝐫𝐞𝐥𝐚𝐭𝐢𝐨𝐧𝐬𝐡𝐢𝐩𝐬 𝐢𝐬 𝐭𝐡𝐞
+                                            𝐤𝐞𝐲 𝐭𝐨 𝐨𝐮𝐫 𝐬𝐮𝐜𝐜𝐞𝐬𝐬. 𝐌𝐨𝐫𝐞𝐨𝐯𝐞𝐫, 𝐰𝐞 𝐛𝐞𝐥𝐢𝐞𝐯𝐞
+                                            𝐢𝐧 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐰𝐞𝐛𝐬𝐢𝐭𝐞𝐬 𝐭𝐡𝐚𝐭 𝐚𝐫𝐞
+                                            𝐬𝐮𝐬𝐭𝐚𝐢𝐧𝐚𝐛𝐥𝐞 𝐚𝐧𝐝 𝐬𝐜𝐚𝐥𝐚𝐛𝐥𝐞, 𝐞𝐧𝐬𝐮𝐫𝐢𝐧𝐠 𝐭𝐡𝐚𝐭
+                                            𝐨𝐮𝐫 𝐜𝐥𝐢𝐞𝐧𝐭𝐬 𝐚𝐫𝐞 𝐚𝐛𝐥𝐞 𝐭𝐨 𝐚𝐜𝐡𝐢𝐞𝐯𝐞 𝐭𝐡𝐞𝐢𝐫
+                                            𝐥𝐨𝐧𝐠-𝐭𝐞𝐫𝐦 𝐠𝐨𝐚𝐥𝐬.
+
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="col-sm-12 col-md-6 col-lg-6 d-flex btn btn-lg fw-bold fs-5 w-50 d-block mx-auto align-items-center">
+                <img src="images/slide2.jpg" class="img-thumbnail h-25" alt="Error" data-aos="flip-left"
+                    data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ===========================cards======================= -->
+    <div style="background-color: #132f3d; height: 500px;">
+        <div style="padding-top: 60px;width: 500px;color: white;margin-left: 400px;text-align: center;">
+            <h2>𝐖𝐄 𝐎𝐅𝐅𝐄𝐑 𝐁𝐔𝐒𝚰𝐍𝐄𝐒𝐒 𝐒𝐎𝐋𝐔𝐓𝚰𝐎𝐍𝐒 𝐓𝐇𝐀𝐓 𝐄𝐍𝐒𝐔𝐑𝐄 𝐘𝐎𝐔𝐑 𝐒𝐔𝐂𝐂𝐄𝐒𝐒</h2>
+        </div>
+        <div style="display: flex; margin-left: 150px;">
+            <div class="divss" data-aos="flip-left">
+                <img src="images/card1.png" alt="Error">
+            </div>
+            <div class="divss" data-aos="flip-right">
+                <img src="images/card2.png" alt="Error">
+            </div>
+            <div class="divss" data-aos="flip-left">
+                <img src="images/card3.png" alt="Error">
+            </div>
+            <div class="divss" data-aos="flip-right">
+                <img src="images/card4.png" alt="Error">
+            </div>
+            <div class="divss" data-aos="flip-left">
+                <img src="images/card5.png" alt="Error">
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================section===================== -->
+    <div>
+        <div style="padding-top: 60px;width: 500px;color:#132f3d;margin-left: 400px;text-align: center;">
+            <h2>𝑻𝑯𝑬 𝑷𝑶𝑾𝑬𝑹 𝑶𝑭 𝑷𝑹𝑶𝑭𝑬𝑺𝑺𝑰𝑶𝑵𝑨𝑳 𝑾𝑬𝑩𝑺𝑰𝑻𝑬 𝑫𝑬𝑺𝑰𝑮𝑵</h2>
+        </div>
+    </div>
+    <center>
+        <div style="text-align: center;width: 600px;font-size: large;">
+            𝐈𝐧𝐯𝐞𝐬𝐭𝐢𝐧𝐠 𝐢𝐧 𝐚 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥𝐥𝐲 𝐝𝐞𝐬𝐢𝐠𝐧𝐞𝐝 𝐰𝐞𝐛𝐬𝐢𝐭𝐞 𝐢𝐬 𝐜𝐫𝐮𝐜𝐢𝐚𝐥
+            𝐟𝐨𝐫 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬𝐞𝐬 𝐬𝐞𝐞𝐤𝐢𝐧𝐠 𝐨𝐧𝐥𝐢𝐧𝐞 𝐬𝐮𝐜𝐜𝐞𝐬𝐬. 𝐈𝐭 𝐞𝐧𝐡𝐚𝐧𝐜𝐞𝐬
+            𝐜𝐫𝐞𝐝𝐢𝐛𝐢𝐥𝐢𝐭𝐲, 𝐮𝐬𝐞𝐫 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞, 𝐚𝐧𝐝 𝐛𝐫𝐚𝐧𝐝 𝐯𝐢𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐲 𝐝𝐫𝐢𝐯𝐢𝐧𝐠
+            𝐠𝐫𝐨𝐰𝐭𝐡 𝐚𝐧𝐝 𝐜𝐮𝐬𝐭𝐨𝐦𝐞𝐫 𝐞𝐧𝐠𝐚𝐠𝐞𝐦𝐞𝐧𝐭.
+        </div>
+    </center>
+    <div class="container">
+        <div class=" row about align-items-center p-2">
+            <div class="col-sm-12 col-md-6 col-lg-6 d-flex align-items-center p-5">
+                <div style="box-shadow: 0px 0.5rem 1rem -0.5rem black;border: 0px;border-width: 15--;">
+                    <div class="para p-4" style="box-shadow: 0px 0.5rem 1rem -0.5rem black;">
+                        <div>
+                            <img src="images/cmd.jpg" alt="Error" style="width: 450px;">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-12 col-md-6 col-lg-6 btn btn-lg fs-5 w-50 d-block mx-auto align-items-center"
+                data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500">
+                <h3 style="text-align: left; margin-bottom: 20px;color:#132f3d;">𝐔𝐍𝐋𝐎𝐂𝐊𝐈𝐍𝐆 𝐒𝐔𝐂𝐂𝐄𝐒𝐒:</h3>
+                <ul style="text-align: left;">
+                    <li class="mb-2">𝐄𝐥𝐞𝐯𝐚𝐭𝐞𝐬 𝐛𝐫𝐚𝐧𝐝 𝐜𝐫𝐞𝐝𝐢𝐛𝐢𝐥𝐢𝐭𝐲 𝐚𝐧𝐝 𝐭𝐫𝐮𝐬𝐭.</li>
+                    <li class="mb-2">𝐄𝐧𝐡𝐚𝐧𝐜𝐞𝐬 𝐮𝐬𝐞𝐫 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐚𝐧𝐝 𝐧𝐚𝐯𝐢𝐠𝐚𝐭𝐢𝐨𝐧.</li>
+                    <li class="mb-2">𝐃𝐫𝐢𝐯𝐞𝐬 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐠𝐫𝐨𝐰𝐭𝐡 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐜𝐮𝐬𝐭𝐨𝐦𝐞𝐫
+                        𝐞𝐧𝐠𝐚𝐠𝐞𝐦𝐞𝐧𝐭.</li>
+                </ul>
+                <p style="text-align: left;">𝐀 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥𝐥𝐲 𝐝𝐞𝐬𝐢𝐠𝐧𝐞𝐝 𝐰𝐞𝐛𝐬𝐢𝐭𝐞
+                    𝐬𝐞𝐫𝐯𝐞𝐬 𝐚𝐬 𝐚 𝐝𝐲𝐧𝐚𝐦𝐢𝐜 𝐭𝐨𝐨𝐥, 𝐩𝐫𝐨𝐩𝐞𝐥𝐥𝐢𝐧𝐠 𝐲𝐨𝐮𝐫 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬
+                    𝐭𝐨𝐰𝐚𝐫𝐝𝐬 𝐮𝐧𝐩𝐚𝐫𝐚𝐥𝐥𝐞𝐥𝐞𝐝 𝐬𝐮𝐜𝐜𝐞𝐬𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐝𝐢𝐠𝐢𝐭𝐚𝐥
+                    𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞. 𝐃𝐨𝐧'𝐭 𝐦𝐢𝐬𝐬 𝐨𝐮𝐭 𝐨𝐧 𝐭𝐡𝐞 𝐭𝐫𝐚𝐧𝐬𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭
+                    𝐚 𝐰𝐞𝐥𝐥-𝐜𝐫𝐚𝐟𝐭𝐞𝐝 𝐨𝐧𝐥𝐢𝐧𝐞 𝐩𝐫𝐞𝐬𝐞𝐧𝐜𝐞 𝐜𝐚𝐧 𝐛𝐫𝐢𝐧𝐠 𝐭𝐨 𝐲𝐨𝐮𝐫 𝐛𝐫𝐚𝐧𝐝.
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- =====================section=============== -->
+    <div style="background-color: #132f3d; height: 750px;">
+        <div style="padding-top: 60px;width: 500px;color: white;margin-left: 400px;text-align: center;"
+            data-aos="fade-left">
+            <h2>𝗚𝗲𝘁 𝗠𝗼𝗿𝗲 𝗪𝗶𝘁𝗵 𝗔 𝗪𝗲𝗯𝘀𝗶𝘁𝗲 𝗗𝗲𝘀𝗶𝗴𝗻𝗲𝗱 𝗕𝘆 𝗠𝗮𝗸𝗲𝗟𝗼𝘁𝘀</h2>
+        </div>
+        <div style="display: flex;font-size: large;gap: 8px;" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+            data-aos-duration="2000">
+            <div class="fabeeha" style="border-radius: 20px;">
+                <center>
+                    <h2 style="height: 90px;background-color: rgb(139, 146, 144);padding-top: 25px;">
+                        𝙼𝙰𝙺𝙴𝙻𝙾𝚃𝚂</h2>
+                </center>
+                <div>
+                    <ul>
+                        <li class="mb-3">𝐈𝐧𝐧𝐨𝐯𝐚𝐭𝐢𝐯𝐞 𝐃𝐞𝐬𝐢𝐠𝐧𝐬 𝐟𝐨𝐫 𝐔𝐧𝐢𝐪𝐮𝐞 𝐁𝐫𝐚𝐧𝐝𝐢𝐧𝐠</li>
+                        <li class="mb-3">𝐒𝐞𝐚𝐦𝐥𝐞𝐬𝐬 𝐔𝐬𝐞𝐫 𝐄𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐟𝐨𝐫 𝐄𝐧𝐠𝐚𝐠𝐞𝐦𝐞𝐧𝐭</li>
+                        <li class="mb-3">𝐌𝐨𝐛𝐢𝐥𝐞-𝐅𝐫𝐢𝐞𝐧𝐝𝐥𝐲 𝐟𝐨𝐫 𝐖𝐢𝐝𝐞𝐫 𝐑𝐞𝐚𝐜𝐡</li>
+                        <li class="mb-3">𝐅𝐚𝐬𝐭 𝐋𝐨𝐚𝐝𝐢𝐧𝐠 𝐟𝐨𝐫 𝐈𝐦𝐩𝐫𝐨𝐯𝐞𝐝 𝐏𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞</li>
+                        <li class="mb-3">𝐒𝐄𝐎-𝐎𝐩𝐭𝐢𝐦𝐢𝐳𝐞𝐝 𝐟𝐨𝐫 𝐇𝐢𝐠𝐡𝐞𝐫 𝐕𝐢𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐲</li>
+                        <li class="mb-3">𝐑𝐨𝐛𝐮𝐬𝐭 𝐒𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐌𝐞𝐚𝐬𝐮𝐫𝐞𝐬 𝐢𝐧 𝐏𝐥𝐚𝐜𝐞</li>
+                        <li class="mb-3">𝐃𝐞𝐝𝐢𝐜𝐚𝐭𝐞𝐝 𝐒𝐮𝐩𝐩𝐨𝐫𝐭 𝐟𝐨𝐫 𝐂𝐥𝐢𝐞𝐧𝐭 𝐒𝐚𝐭𝐢𝐬𝐟𝐚𝐜𝐭𝐢𝐨𝐧
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="fabeha" style="border-radius: 20px;">
+                <center>
+                    <h2 style="height: 90px;background-color: rgb(139, 146, 144);padding-top: 25px;">𝙾𝚄𝚁
+                        𝙲𝙾𝙼𝙿𝙴𝚃𝙸𝚃𝙾𝚁𝚂
+                    </h2>
+                </center>
+                <div>
+                    <ul>
+                        <li class="mb-3">𝐋𝐢𝐦𝐢𝐭𝐞𝐝 𝐂𝐮𝐬𝐭𝐨𝐦𝐢𝐳𝐚𝐭𝐢𝐨𝐧 𝐎𝐩𝐭𝐢𝐨𝐧𝐬</li>
+                        <li class="mb-3">𝐋𝐨𝐧𝐠𝐞𝐫 𝐓𝐮𝐫𝐧𝐚𝐫𝐨𝐮𝐧𝐝 𝐓𝐢𝐦𝐞 𝐟𝐨𝐫 𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬</li>
+                        <li class="mb-3">𝐇𝐢𝐠𝐡 𝐈𝐧𝐢𝐭𝐢𝐚𝐥 𝐒𝐭𝐚𝐫𝐭𝐮𝐩 𝐄𝐱𝐩𝐞𝐧𝐬𝐞𝐬</li>
+                        <li class="mb-3">𝐋𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐂𝐮𝐫𝐯𝐞 𝐟𝐨𝐫 𝐍𝐞𝐰 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬</li>
+                        <li class="mb-3">𝐃𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐲 𝐨𝐧 𝐒𝐥𝐨𝐰𝐞𝐫 𝐇𝐨𝐬𝐭𝐢𝐧𝐠 𝐒𝐞𝐫𝐯𝐢𝐜𝐞𝐬</li>
+                        <li class="mb-3">𝐋𝐢𝐦𝐢𝐭𝐞𝐝 𝐈𝐧𝐭𝐞𝐠𝐫𝐚𝐭𝐢𝐨𝐧 𝐰𝐢𝐭𝐡 𝐓𝐡𝐢𝐫𝐝-𝐏𝐚𝐫𝐭𝐲 𝐀𝐩𝐩𝐬
+                        </li>
+                        <li class="mb-3">𝐂𝐨𝐧𝐭𝐢𝐧𝐮𝐨𝐮𝐬 𝐔𝐩𝐝𝐚𝐭𝐞𝐬 𝐌𝐚𝐲 𝐑𝐞𝐪𝐮𝐢𝐫𝐞 𝐃𝐨𝐰𝐧𝐭𝐢𝐦𝐞</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================section======================== -->
+    <section href="clients">
+        <div>
+            <center>
+                <h2 style="padding-top: 45px;color: #132f3d;">𝑾𝒉𝒂𝒕 𝑶𝒖𝒓 𝑪𝒍𝒊𝒆𝒏𝒕𝒔 𝑨𝒓𝒆 𝑺𝒂𝒚𝒊𝒏𝒈</h2>
+            </center>
+        </div>
+        <div class="container p-3 pb-5 mt-3">
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                    <div class="gallery card h-100">
+                        <div class="card-body">
+                            <P class="fs-3 mt-2 text-center" style="color: #132f3d;"><em>Sandra C.</em></P>
+                            <P class="fs-6 mt-2 text-center">“𝚃𝚑𝚎𝚢 𝚍𝚎𝚕𝚒𝚟𝚎𝚛𝚎𝚍 𝚊 𝚠𝚎𝚋𝚜𝚒𝚝𝚎 𝚝𝚑𝚊𝚝
+                                𝚗𝚘𝚝 𝚘𝚗𝚕𝚢
+                                𝚕𝚘𝚘𝚔𝚜 𝚐𝚛𝚎𝚊𝚝 𝚋𝚞𝚝 𝚊𝚕𝚜𝚘 𝚏𝚞𝚗𝚌𝚝𝚒𝚘𝚗𝚜 𝚏𝚕𝚊𝚠𝚕𝚎𝚜𝚜𝚕𝚢.
+                                𝚃𝚑𝚎𝚒𝚛 𝚎𝚡𝚙𝚎𝚛𝚝𝚒𝚜𝚎 𝚊𝚗𝚍 𝚍𝚎𝚍𝚒𝚌𝚊𝚝𝚒𝚘𝚗 𝚖𝚊𝚍𝚎 𝚘𝚞𝚛
+                                𝚘𝚗𝚕𝚒𝚗𝚎 𝚙𝚛𝚎𝚜𝚎𝚗𝚌𝚎 𝚜𝚝𝚊𝚗𝚍 𝚘𝚞𝚝 𝚊𝚗𝚍 𝚋𝚘𝚘𝚜𝚝𝚎𝚍
+                                𝚘𝚞𝚛 𝚋𝚞𝚜𝚒𝚗𝚎𝚜𝚜. 𝙷𝚒𝚐𝚑𝚕𝚢 𝚛𝚎𝚌𝚘𝚖𝚖𝚎𝚗𝚍𝚎𝚍!”</P>
+                        </div>
+                    </div>
+                </div>
+                <div class="col" data-aos="flip-left" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                    <div class=" gallery card h-100">
+                        <div class="card-body">
+                            <P class="fs-3 mt-2 text-center" style="color: #132f3d;"><em>Bernard Renfro</em></P>
+                            <P class="fs-6 mt-2 text-center">𝙾𝚞𝚛 𝚎𝚡𝚙𝚎𝚛𝚒𝚎𝚗𝚌𝚎 𝚠𝚘𝚛𝚔𝚒𝚗𝚐 𝚠𝚒𝚝𝚑 𝚝𝚑𝚎
+                                𝙼𝚊𝚔𝚎
+                                𝙻𝚘𝚝𝚜 𝚝𝚎𝚊𝚖 𝚠𝚊𝚜 𝚎𝚡𝚌𝚎𝚙𝚝𝚒𝚘𝚗𝚊𝚕. 𝚃𝚑𝚎𝚢
+                                𝚝𝚛𝚊𝚗𝚜𝚏𝚘𝚛𝚖𝚎𝚍 𝚘𝚞𝚛 𝚘𝚞𝚝𝚍𝚊𝚝𝚎𝚍 𝚠𝚎𝚋𝚜𝚒𝚝𝚎 𝚒𝚗𝚝𝚘 𝚊
+                                𝚟𝚒𝚜𝚞𝚊𝚕𝚕𝚢 𝚜𝚝𝚞𝚗𝚗𝚒𝚗𝚐 𝚊𝚗𝚍 𝚞𝚜𝚎𝚛-𝚏𝚛𝚒𝚎𝚗𝚍𝚕𝚢
+                                𝚙𝚕𝚊𝚝𝚏𝚘𝚛𝚖 𝚝𝚑𝚊𝚝 𝚙𝚎𝚛𝚏𝚎𝚌𝚝𝚕𝚢 𝚛𝚎𝚙𝚛𝚎𝚜𝚎𝚗𝚝𝚜 𝚘𝚞𝚛
+                                𝚋𝚛𝚊𝚗𝚍. 𝚃𝚑𝚎𝚒𝚛 𝚌𝚛𝚎𝚊𝚝𝚒𝚟𝚒𝚝𝚢 𝚊𝚝𝚝𝚎𝚗𝚝𝚒𝚘𝚗 𝚝𝚘 𝚍𝚎𝚝𝚊𝚒𝚕,
+                                𝚊𝚗𝚍 𝚜𝚎𝚊𝚖𝚕𝚎𝚜𝚜 𝚌𝚘𝚖𝚖𝚞𝚗𝚒𝚌𝚊𝚝𝚒𝚘𝚗 𝚖𝚊𝚍𝚎 𝚝𝚑𝚎
+                                𝚎𝚗𝚝𝚒𝚛𝚎 𝚙𝚛𝚘𝚌𝚎𝚜𝚜 𝚊 𝚋𝚛𝚎𝚎𝚣𝚎. 𝚆𝚎 𝚌𝚘𝚞𝚕𝚍𝚗’𝚝 𝚋𝚎
+                                𝚑𝚊𝚙𝚙𝚒𝚎𝚛 𝚠𝚒𝚝𝚑 𝚝𝚑𝚎 𝚛𝚎𝚜𝚞𝚕𝚝𝚜!</P>
+                        </div>
+                    </div>
+                </div>
+                <div class="col" data-aos="fade-left" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                    <div class="gallery card h-100">
+                        <div class="card-body">
+                            <P class="fs-3 mt-2 text-center" style="color: #132f3d;"><em>Joyce M.</em></P>
+                            <P class="fs-6 mt-2 text-center">𝚆𝚒𝚝𝚑𝚒𝚗 𝚓𝚞𝚜𝚝 𝚝𝚑𝚛𝚎𝚎 𝚖𝚘𝚗𝚝𝚑𝚜 𝚘𝚏
+                                𝚕𝚊𝚞𝚗𝚌𝚑𝚒𝚗𝚐 𝚖𝚢
+                                𝚗𝚎𝚠 𝚠𝚎𝚋𝚜𝚒𝚝𝚎, 𝙸’𝚟𝚎 𝚜𝚎𝚎𝚗 𝚊 𝚜𝚒𝚐𝚗𝚒𝚏𝚒𝚌𝚊𝚗𝚝
+                                𝚒𝚗𝚌𝚛𝚎𝚊𝚜𝚎 𝚒𝚗 𝚕𝚎𝚊𝚍𝚜 𝚊𝚗𝚍 𝚜𝚊𝚕𝚎𝚜 𝚌𝚘𝚖𝚙𝚊𝚛𝚎𝚍 𝚝𝚘
+                                𝚝𝚑𝚎 𝚝𝚠𝚘 𝚢𝚎𝚊𝚛𝚜 𝚠𝚒𝚝𝚑 𝚖𝚢 𝚘𝚕𝚍 𝚍𝚎𝚜𝚒𝚐𝚗.
+                                𝙿𝚛𝚒𝚘𝚛𝚒𝚝𝚒𝚣𝚒𝚗𝚐 𝚊𝚗 𝚎𝚏𝚏𝚎𝚌𝚝𝚒𝚟𝚎 𝚞𝚜𝚎𝚛 𝚎𝚡𝚙𝚎𝚛𝚒𝚎𝚗𝚌𝚎
+                                𝚑𝚊𝚜 𝚋𝚎𝚎𝚗 𝚊 𝚐𝚊𝚖𝚎-𝚌𝚑𝚊𝚗𝚐𝚎𝚛 𝚏𝚘𝚛 𝚖𝚢 𝚋𝚞𝚜𝚒𝚗𝚎𝚜𝚜.</P>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ====================Footer============== -->
+    <footer class="footer">
+        <div class="col-sm-12 col-md-6 col-lg-6">
+            <div class="footer2">
+                <div class="div1">
+                    <img src="images/logo1.png" alt="Error">
+                </div>
+                <div class="vline">
+
+                </div>
+                <div class="link" style="margin-left: 100px;">
+                    <h3 class="history">Our Portfolio</h3>
+                    <ul class="links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html">Portfolio</a></li>
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="signup.html">Signup</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="vline"></div>
+                </div>
+                <div class="icon" style="margin-top: 90px; display: flex;">
+                    <a
+                        href="https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Faccounts%2Fonetap%2F%3Fnext%3Dhttps%253A%252F%252Fwww.instagram.com%252Fdirect%252Finbox%252F%253F__coig_login%253D1%26__coig_login%3D1#"><i
+                            class="fa-brands fa-square-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/"><i class="fa-brands fa-square-facebook"></i>
+                    </a>
+                    <a href="https://www.facebook.com/TwitterInc/"><i class="fa-brands fa-square-twitter"></i>
+                    </a>
+                </div>
+            </div> 
+        </div>
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+</body>
+</html>
